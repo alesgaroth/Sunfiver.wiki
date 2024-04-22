@@ -14,9 +14,11 @@ Constructing land in space will require developing some new techniques and techn
 ## vision
 Planting trees in whose shade we may never sit.
 
-One million trillionaires to be created.
+One thousand trillionaires to be created.
 
-Seven billion millionaires.
+One million billionaires.
+
+Eight billion millionaires.
 
 
 
