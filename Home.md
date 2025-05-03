@@ -14,11 +14,26 @@ Constructing land in space will require developing some new techniques and techn
 ## vision
 Planting trees in whose shade we may never sit.
 
-One thousand trillionaires to be created.
+1 000 000 people living and working and exploring in space.
 
-One million billionaires.
+## mission
+To make sure that there's somewhere for those 1 000 000 people to live
 
-Eight billion millionaires.
+## Parts
 
+Sunfiver is the real-estate company.
 
+We will need a construction company to actually build the land, houses, shops, factories.
 
+We will need manufacturing companies to produce the various things needed for construction:
+1) chairs
+2) tables
+3) paneling
+4) rebar
+5) concrete slabs
+6) power systems
+7) etc.
+
+We will need refineries to turn out material for the manufacturing companies.
+
+We will need asteroid collectors and moon miners to provide the raw material for the refineries.
